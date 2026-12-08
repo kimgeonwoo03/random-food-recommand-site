@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fc633c"><meta name="description" content="오늘 뭐 먹을지 고민될 때. 취향에 맞는 메뉴를 골라보고 좋아하는 메뉴는 저장하세요.">
+  <title>오늘 뭐 먹지? — 한 끼의 작은 발견</title>
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="brand" href="./"><span class="brand-icon" aria-hidden="true">◡</span> 오늘 뭐 먹지<span class="orange">?</span></a><span class="header-note">매일의 가장 맛있는 고민</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow"><span aria-hidden="true">✳</span> A LITTLE HELP FOR YOUR NEXT MEAL</p><h1>고민은 짧게,<br>한 끼는 <span>맛있게.</span></h1><p class="subtitle">늘 먹던 것 말고, 오늘은 새로운 메뉴 어때요?</p></section>
+    <section class="picker" aria-label="메뉴 추천">
+      <div class="filter-heading"><h2>지금 끌리는 음식은?</h2><span id="pool-count">36가지 메뉴</span></div>
+      <div class="filters" role="group" aria-label="음식 종류">
+        <button class="filter active" data-category="전체" aria-pressed="true">🍽️ 전체</button><button class="filter" data-category="한식" aria-pressed="false">🍚 한식</button><button class="filter" data-category="중식" aria-pressed="false">🥟 중식</button><button class="filter" data-category="일식" aria-pressed="false">🍣 일식</button><button class="filter" data-category="양식" aria-pressed="false">🍝 양식</button><button class="filter" data-category="분식" aria-pressed="false">🍢 분식</button><button class="filter" data-category="가벼운 한 끼" aria-pressed="false">🥗 가벼운 한 끼</button>
+      </div>
+      <article class="recommendation" id="result-card">
+        <div class="food-art" aria-hidden="true"><span class="art-note">a delicious little decision</span><span class="spark s1">✦</span><span class="spark s2">✧</span><div class="plate"><span id="food-emoji">🥗</span></div><span class="art-caption">GOOD FOOD, GOOD MOOD</span></div>
+        <div class="food-info"><p class="result-kicker">오늘의 한 끼로 추천해요</p><div class="result-text" aria-live="polite" aria-atomic="true"><span class="category-tag" id="food-category">한식</span><h2 id="food-name">비빔밥</h2><p id="food-description">알록달록한 나물에 고추장 한 숟갈.<br>쓱쓱 비비면 기분까지 든든해져요.</p></div><div class="food-tags" id="food-tags"><span>든든한</span><span>채소 가득</span></div><button id="favorite-toggle" class="save-button" aria-pressed="false"><span aria-hidden="true">♡</span> 즐겨찾기 저장</button></div>
+      </article>
+      <button class="pick-button" id="pick-button"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="4" transform="rotate(-8 12 12)"/><circle cx="8" cy="8" r="1" fill="currentColor"/><circle cx="16" cy="16" r="1" fill="currentColor"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span id="pick-label">메뉴 골라줘!</span></button>
+      <p class="button-note">마음에 들 때까지, 몇 번이든 골라보세요.</p>
+    </section>
+    <section class="favorites" aria-labelledby="favorites-title"><div class="favorites-heading"><h2 id="favorites-title">내가 찜한 메뉴 <span id="favorites-count">0</span></h2><span>다음 한 끼를 위한 작은 리스트</span></div><div id="favorites-list"><p class="empty-state">♡ 마음에 드는 메뉴를 발견하면 여기에 담아두세요.</p></div><p class="storage-note" id="storage-note">즐겨찾기는 지금 사용하는 브라우저에 저장돼요.</p></section>
+  </main>
+  <footer><span class="brand small">오늘 뭐 먹지<span class="orange">?</span></span><span>오늘도 잘 챙겨 먹어요.</span></footer>
+</body>
+</html>
